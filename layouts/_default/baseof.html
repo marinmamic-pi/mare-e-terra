@@ -5,6 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>{{ if .IsHome }}{{ .Site.Title }} — {{ .Site.Params.tagline }}{{ else }}{{ .Title }} — {{ .Site.Title }}{{ end }}</title>
   {{ with .Description | default .Site.Params.description }}<meta name="description" content="{{ . }}">{{ end }}
+  <link rel="canonical" href="{{ .Permalink }}">
   <link rel="stylesheet" href="/css/style.css">
   {{ block "head" . }}{{ end }}
 </head>
@@ -17,6 +18,7 @@
       </div>
       <nav class="nav" aria-label="Sections">
         <a href="/">Latest</a>
+        <a href="/posts/">Archive</a>
         <a href="/about/">About</a>
       </nav>
     </div>

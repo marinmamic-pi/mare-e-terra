@@ -1,0 +1,17 @@
+{{ define "main" }}
+<section class="lede">
+  <p class="lede__kicker">Archive</p>
+  <h1 class="lede__title">{{ with .Title }}{{ . }}{{ else }}Everything published{{ end }}</h1>
+  <p class="lede__standfirst">Every piece we have run, newest first. Nothing is removed when it ages; if we got something wrong, the correction sits at the foot of the piece.</p>
+</section>
+
+<section class="list" aria-label="Pieces">
+  {{ range .Pages }}
+  <article class="card">
+    <h2><a href="{{ .RelPermalink }}">{{ .Title }}</a></h2>
+    {{ with .Params.standfirst }}<p>{{ . }}</p>{{ end }}
+    <p class="byline">{{ with .Params.author }}{{ . }}{{ else }}Mare e Terra{{ end }} · {{ .Date.Format "2 January 2006" }}</p>
+  </article>
+  {{ end }}
+</section>
+{{ end }}
