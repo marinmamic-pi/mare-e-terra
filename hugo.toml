@@ -2,6 +2,7 @@ baseURL = "https://mare-e-terra.com/"
 languageCode = "en"
 title = "Mare e Terra"
 disableKinds = ["taxonomy", "term", "RSS"]
+buildFuture = true
 
 [params]
   tagline = "Food from the Adriatic coast"
