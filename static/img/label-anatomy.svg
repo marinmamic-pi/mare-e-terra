@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 620" width="1200" height="620" role="img" aria-labelledby="t d">
+  <title id="t">Anatomy of an olive oil back label</title>
+  <desc id="d">A cream label on a dark green bottle. Five annotations mark the category name, the mill and place, the best-before date, storage advice, and a dashed box where a harvest year would appear if the producer printed one.</desc>
+  <rect width="1200" height="620" fill="#f5f2ea"/>
+
+  <!-- bottle silhouette -->
+  <g>
+    <path d="M470 60 h150 v70 c0 26 34 44 34 92 v330 a26 26 0 0 1 -26 26 h-166 a26 26 0 0 1 -26 -26 v-330 c0 -48 34 -66 34 -92 z" fill="#17454b"/>
+    <rect x="486" y="34" width="118" height="34" rx="6" fill="#0e2f34"/>
+    <rect x="462" y="252" width="166" height="240" rx="4" fill="#fbf9f4" stroke="#d8d2c4"/>
+  </g>
+
+  <!-- label content, small -->
+  <g font-family="Georgia, 'Times New Roman', serif" fill="#1a1c1b">
+    <text x="484" y="284" font-size="15">MARE E TERRA — specimen</text>
+    <text x="484" y="312" font-size="22" letter-spacing="0.5">EXTRA VIRGIN</text>
+    <text x="484" y="338" font-size="22" letter-spacing="0.5">OLIVE OIL</text>
+    <text x="484" y="366" font-size="12" fill="#4a4f4c">Istarsko ekstra djevičansko</text>
+    <text x="484" y="384" font-size="12" fill="#4a4f4c">maslinovo ulje</text>
+    <text x="484" y="410" font-size="12" fill="#4a4f4c">0,5 L</text>
+    <text x="484" y="430" font-size="12" fill="#4a4f4c">Best before 06/2027</text>
+    <text x="484" y="450" font-size="12" fill="#4a4f4c">Store away from light and heat</text>
+    <text x="484" y="470" font-size="11" fill="#4a4f4c">Lot 26-114</text>
+  </g>
+
+  <!-- annotation rules -->
+  <g stroke="#a9502f" stroke-width="2" fill="none">
+    <path d="M628 300 H790"/>
+    <path d="M628 352 H790"/>
+    <path d="M628 430 H790"/>
+    <path d="M628 452 H790"/>
+    <path d="M628 486 H700 V520"/>
+  </g>
+  <g stroke="#a9502f" stroke-width="2" stroke-dasharray="6 5" fill="none">
+    <rect x="462" y="396" width="166" height="42" rx="3"/>
+  </g>
+  <path d="M628 416 H720" stroke="#a9502f" stroke-width="2" fill="none"/>
+
+  <!-- annotation text -->
+  <g font-family="system-ui, -apple-system, 'Segoe UI', Arial, sans-serif" fill="#1a1c1b">
+    <text x="800" y="294" font-size="19" font-weight="600">1. The legal category name</text>
+    <text x="800" y="318" font-size="15" fill="#4a4f4c">A sales name fixed in law. Eight limits attach to it.</text>
+
+    <text x="800" y="346" font-size="19" font-weight="600">2. Place and mill</text>
+    <text x="800" y="370" font-size="15" fill="#4a4f4c">Where the olives were grown and pressed.</text>
+
+    <text x="800" y="424" font-size="19" font-weight="600">3. Best before, not harvest</text>
+    <text x="800" y="448" font-size="15" fill="#4a4f4c">A date the bottle must carry. It is not the year of the fruit.</text>
+
+    <text x="800" y="478" font-size="19" font-weight="600">4. Storage advice</text>
+    <text x="800" y="502" font-size="15" fill="#4a4f4c">Light and heat are what the numbers are measuring.</text>
+
+    <text x="720" y="532" font-size="19" font-weight="600">5. Harvest year</text>
+    <text x="720" y="560" font-size="15" fill="#4a4f4c">Optional. This is the one line a cook most wants, and the</text>
+    <text x="720" y="580" font-size="15" fill="#4a4f4c">rules do not require it. Diagram: Mateo Bianchi.</text>
+  </g>
+
+  <!-- caption strip -->
+  <rect x="0" y="596" width="1200" height="24" fill="#17454b"/>
+  <text x="24" y="612" font-family="system-ui, -apple-system, Arial, sans-serif" font-size="12" fill="#f5f2ea" letter-spacing="1.4">MARE E TERRA — LABEL ANATOMY — DAY 1</text>
+</svg>
