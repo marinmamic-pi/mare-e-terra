@@ -1,16 +1,31 @@
-<!doctype html>
-<html lang="en">
-<head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>{{ .Site.Title }}</title>
-  <link rel="stylesheet" href="/css/style.css">
-  <meta name="robots" content="noindex">
-</head>
-<body>
-  <main>
-    <h1>{{ .Site.Title }}</h1>
-    <p>This publication is being prepared.</p>
-  </main>
-</body>
-</html>
+{{ define "main" }}
+{{ $pages := where site.RegularPages "Section" "posts" }}
+{{ $lead := index $pages 0 }}
+{{ with $lead }}
+<section class="lede">
+  <p class="lede__kicker">{{ with .Params.kicker }}{{ . }}{{ else }}From the Adriatic{{ end }}</p>
+  <h1 class="lede__title"><a href="{{ .RelPermalink }}">{{ .Title }}</a></h1>
+  {{ with .Params.standfirst }}<p class="lede__standfirst">{{ . }}</p>{{ end }}
+  <p class="byline">{{ with .Params.author }}{{ . }}{{ else }}Mare e Terra{{ end }} · {{ .Date.Format "2 January 2006" }}</p>
+</section>
+{{ end }}
+
+{{ if gt (len $pages) 1 }}
+<section class="list" aria-label="More pieces">
+  {{ range after 1 $pages }}
+  <article class="card">
+    <h2><a href="{{ .RelPermalink }}">{{ .Title }}</a></h2>
+    {{ with .Params.standfirst }}<p>{{ . }}</p>{{ end }}
+    <p class="byline">{{ with .Params.author }}{{ . }}{{ else }}Mare e Terra{{ end }} · {{ .Date.Format "2 January 2006" }}</p>
+  </article>
+  {{ end }}
+</section>
+{{ end }}
+
+{{ with site.GetPage "/about" }}
+<section class="list" aria-label="About">
+  <p class="kicker">The publication</p>
+  <div class="article__body" style="margin-top:0.5rem">{{ .Summary }}</div>
+</section>
+{{ end }}
+{{ end }}

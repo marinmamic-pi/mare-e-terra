@@ -1,0 +1,25 @@
+{{ define "main" }}
+<article class="article">
+  <header class="article__head">
+    <p class="kicker">{{ with .Params.kicker }}{{ . }}{{ else }}{{ .Section }}{{ end }}</p>
+    <h1 class="article__title">{{ .Title }}</h1>
+    {{ with .Params.standfirst }}<p class="article__standfirst">{{ . }}</p>{{ end }}
+    <p class="byline">{{ with .Params.author }}{{ . }}{{ else }}Mare e Terra{{ end }} · {{ .Date.Format "2 January 2006" }}</p>
+  </header>
+
+  <div class="article__body">
+    {{ .Content }}
+  </div>
+
+  {{ with .Params.sources }}
+  <aside class="sources">
+    <h2>Sources and credits</h2>
+    <ol>
+      {{ range . }}
+      <li>{{ .title }} — <a href="{{ .url }}">{{ .host }}</a>{{ with .fetched }} (fetched {{ . }}){{ end }}</li>
+      {{ end }}
+    </ol>
+  </aside>
+  {{ end }}
+</article>
+{{ end }}
