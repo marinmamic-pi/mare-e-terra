@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>{{ if .IsHome }}{{ .Site.Title }} — {{ .Site.Params.tagline }}{{ else }}{{ .Title }} — {{ .Site.Title }}{{ end }}</title>
   {{ with .Description | default .Site.Params.description }}<meta name="description" content="{{ . }}">{{ end }}
-  <link rel="canonical" href="{{ .Permalink }}">
+  {{ block "canonical" . }}<link rel="canonical" href="{{ .Permalink }}">{{ end }}
   <link rel="stylesheet" href="/css/style.css">
   {{ block "head" . }}{{ end }}
 </head>
