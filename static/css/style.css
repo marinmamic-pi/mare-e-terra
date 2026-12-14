@@ -1,0 +1,5 @@
+:root { color-scheme: light; }
+body { margin: 0; font-family: Georgia, "Times New Roman", serif; background: #faf7f2; color: #23201c; }
+main { max-width: 34rem; margin: 18vh auto; padding: 0 1.5rem; text-align: center; }
+h1 { font-size: 2rem; font-weight: 400; letter-spacing: .01em; }
+p { color: #6b6257; }

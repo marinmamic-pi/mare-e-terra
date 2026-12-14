@@ -1,0 +1,7 @@
+baseURL = "https://mare-e-terra.com/"
+languageCode = "en"
+title = "New Publication"
+disableKinds = ["taxonomy", "term", "RSS", "sitemap"]
+
+[params]
+  placeholder = true
