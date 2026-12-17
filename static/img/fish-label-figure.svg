@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 520" width="900" height="520" role="img" aria-labelledby="t d">
+  <title id="t">A fish label with the five mandatory lines numbered</title>
+  <desc id="d">A card showing five numbered lines — species and scientific name, production method, area, defrosted status, date — with a legend naming the article of Regulation 1379/2013 behind each.</desc>
+  <rect width="900" height="520" fill="#fbf9f4"/>
+  <g font-family="Helvetica, Arial, sans-serif" fill="#1e2b26">
+    <!-- label card -->
+    <rect x="48" y="48" width="420" height="404" rx="6" fill="#fffdf6" stroke="#1e2b26" stroke-width="2"/>
+    <text x="72" y="88" font-size="13" letter-spacing="2" fill="#6b7d74">MARE E TERRA — FISH COUNTER (example)</text>
+    <line x1="72" y1="102" x2="444" y2="102" stroke="#c9d2cc" stroke-width="1.5"/>
+
+    <!-- row 1 -->
+    <circle cx="86" cy="150" r="15" fill="#1e2b26"/>
+    <text x="86" y="156" font-size="15" text-anchor="middle" fill="#fffdf6">1</text>
+    <text x="116" y="146" font-size="21" font-weight="bold">Sea bass</text>
+    <text x="116" y="168" font-size="15" font-style="italic" fill="#4b5c55">Dicentrarchus labrax</text>
+
+    <!-- row 2 -->
+    <circle cx="86" cy="216" r="15" fill="#1e2b26"/>
+    <text x="86" y="222" font-size="15" text-anchor="middle" fill="#fffdf6">2</text>
+    <text x="116" y="222" font-size="19" letter-spacing="1">FARMED</text>
+
+    <!-- row 3 -->
+    <circle cx="86" cy="276" r="15" fill="#1e2b26"/>
+    <text x="86" y="282" font-size="15" text-anchor="middle" fill="#fffdf6">3</text>
+    <text x="116" y="282" font-size="17">Farmed in Croatia</text>
+
+    <!-- row 4 -->
+    <circle cx="86" cy="336" r="15" fill="#1e2b26"/>
+    <text x="86" y="342" font-size="15" text-anchor="middle" fill="#fffdf6">4</text>
+    <text x="116" y="342" font-size="17">Defrosted: no</text>
+
+    <!-- row 5 -->
+    <circle cx="86" cy="396" r="15" fill="#1e2b26"/>
+    <text x="86" y="402" font-size="15" text-anchor="middle" fill="#fffdf6">5</text>
+    <text x="116" y="402" font-size="17">Best before 19.12.2026</text>
+
+    <!-- legend -->
+    <text x="510" y="74" font-size="12" letter-spacing="2" fill="#6b7d74">WHAT THE NUMBER STANDS FOR</text>
+    <g font-size="14">
+      <text x="510" y="118">1  Commercial designation and</text>
+      <text x="524" y="138">scientific name — Art. 35(1)(a)</text>
+
+      <text x="510" y="180">2  Production method: caught,</text>
+      <text x="524" y="200">caught in freshwater, farmed — Art. 35(1)(b)</text>
+
+      <text x="510" y="242">3  Area caught or farmed (and,</text>
+      <text x="524" y="262">if caught, gear category) — Art. 35(1)(c)</text>
+
+      <text x="510" y="304">4  Whether the product has</text>
+      <text x="524" y="324">been defrosted — Art. 35(1)(d)</text>
+
+      <text x="510" y="366">5  Date of minimum durability,</text>
+      <text x="524" y="386">where appropriate — Art. 35(1)(e)</text>
+    </g>
+    <line x1="510" y1="410" x2="852" y2="410" stroke="#c9d2cc" stroke-width="1.5"/>
+    <text x="510" y="434" font-size="12.5" fill="#4b5c55">Regulation (EU) No 1379/2013, Chapter IV, Article 35(1).</text>
+    <text x="510" y="454" font-size="12.5" fill="#4b5c55">An example drawn for Mare e Terra; not a real label.</text>
+    <text x="48" y="492" font-size="12" fill="#6b7d74">Illustration: Mateo Bianchi / Mare e Terra (own work), 17 December 2026.</text>
+  </g>
+</svg>
