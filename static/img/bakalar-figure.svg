@@ -1,0 +1,109 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 520" width="900" height="520" role="img" aria-labelledby="t d">
+  <title id="t">Two ways to finish the Christmas Eve cod: na bijelo with olive oil, garlic, potato, parsley and lemon; na crveno with tomato</title>
+  <desc id="d">Two panels. Left, the white version, na bijelo: icons of a bottle of olive oil, a garlic bulb, a potato, a parsley sprig and a lemon, with a line saying onion, garlic and oil at the start, lemon and parsley off the heat. Right, the red version, na crveno: a tomato and the words the same cod, potatoes, onion and garlic, with tomato stirred in before the end. Below both panels: dried cod from Norway, soaked 24–36 hours in cold water, the water changed every 6–8 hours; potatoes, onion, garlic, olive oil, then lemon and parsley off the heat.</desc>
+  <rect width="900" height="520" fill="#fbf9f4"/>
+  <g font-family="Helvetica, Arial, sans-serif" fill="#1a1c1b">
+    <text x="48" y="38" font-size="12" letter-spacing="2" fill="#6b7d74">TWO VERSIONS OF THE CHRISTMAS EVE COD</text>
+    <line x1="48" y1="50" x2="852" y2="50" stroke="#d8d2c4" stroke-width="1.5"/>
+
+    <!-- ===== left panel: na bijelo ===== -->
+    <rect x="48" y="66" width="390" height="330" rx="6" fill="#fffdf6" stroke="#1a1c1b" stroke-width="2"/>
+    <text x="72" y="96" font-size="12" letter-spacing="1.5" fill="#a9502f">THE WHITE VERSION</text>
+    <text x="72" y="132" font-family="Georgia, 'Times New Roman', serif" font-size="30" font-weight="bold">na bijelo</text>
+
+    <!-- olive oil bottle -->
+    <g>
+      <rect x="92" y="210" width="24" height="76" rx="4" fill="#e8dfc8" stroke="#1a1c1b" stroke-width="3"/>
+      <rect x="99" y="186" width="10" height="26" fill="#e8dfc8" stroke="#1a1c1b" stroke-width="3"/>
+      <rect x="97" y="178" width="14" height="10" rx="2" fill="#1a1c1b"/>
+      <rect x="95" y="232" width="18" height="32" fill="#fbf9f4" stroke="#1a1c1b" stroke-width="1.5"/>
+      <ellipse cx="104" cy="248" rx="4" ry="7" fill="#a9502f"/>
+    </g>
+
+    <!-- garlic bulb -->
+    <g>
+      <path d="M170 214 C 152 224 148 250 156 268 C 160 278 176 282 184 272 C 194 258 190 226 170 214 Z" fill="#e8dfc8" stroke="#1a1c1b" stroke-width="3"/>
+      <path d="M170 218 C 162 236 162 258 170 278" stroke="#1a1c1b" stroke-width="2" fill="none"/>
+      <path d="M170 218 C 178 236 178 258 170 278" stroke="#1a1c1b" stroke-width="2" fill="none"/>
+      <path d="M159 252 C 165 248 175 248 181 252" stroke="#1a1c1b" stroke-width="2" fill="none"/>
+      <line x1="170" y1="214" x2="170" y2="198" stroke="#1a1c1b" stroke-width="3"/>
+    </g>
+
+    <!-- potato -->
+    <g transform="rotate(-14 236 246)">
+      <ellipse cx="236" cy="246" rx="31" ry="21" fill="#e8dfc8" stroke="#1a1c1b" stroke-width="3"/>
+      <circle cx="224" cy="242" r="2.4" fill="#1a1c1b"/>
+      <circle cx="245" cy="238" r="2" fill="#1a1c1b"/>
+      <circle cx="238" cy="256" r="2.2" fill="#1a1c1b"/>
+      <path d="M250 251 q4 2 6 7" stroke="#1a1c1b" stroke-width="2" fill="none"/>
+    </g>
+
+    <!-- parsley sprig -->
+    <g>
+      <path d="M302 286 C 300 264 304 248 302 224" stroke="#6b7d74" stroke-width="3" fill="none" stroke-linecap="round"/>
+      <path d="M302 218 C 288 212 284 196 292 184 C 306 190 310 206 302 218 Z" fill="#6b7d74"/>
+      <path d="M302 262 C 294 254 286 250 278 244" stroke="#6b7d74" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+      <path d="M276 244 C 262 240 258 226 264 214 C 278 220 282 234 276 244 Z" fill="#6b7d74"/>
+      <path d="M302 254 C 312 248 320 244 328 236" stroke="#6b7d74" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+      <path d="M330 236 C 344 232 348 218 342 206 C 328 212 324 226 330 236 Z" fill="#6b7d74"/>
+    </g>
+
+    <!-- lemon -->
+    <g>
+      <ellipse cx="368" cy="250" rx="28" ry="19" fill="#e8dfc8" stroke="#1a1c1b" stroke-width="3"/>
+      <path d="M340 250 q-4 0 -7 1" stroke="#1a1c1b" stroke-width="3" fill="none" stroke-linecap="round"/>
+      <path d="M396 250 q4 0 7 1" stroke="#1a1c1b" stroke-width="3" fill="none" stroke-linecap="round"/>
+      <circle cx="358" cy="246" r="1.8" fill="#1a1c1b"/>
+      <circle cx="372" cy="255" r="1.8" fill="#1a1c1b"/>
+      <circle cx="381" cy="243" r="1.8" fill="#1a1c1b"/>
+      <path d="M384 234 C 391 225 400 224 407 227 C 399 235 391 238 384 234 Z" fill="#6b7d74"/>
+    </g>
+
+    <g font-size="11.5" fill="#4a4f4c" text-anchor="middle">
+      <text x="104" y="314">olive oil</text>
+      <text x="170" y="314">garlic</text>
+      <text x="236" y="314">potato</text>
+      <text x="302" y="314">parsley</text>
+      <text x="368" y="314">lemon</text>
+    </g>
+
+    <line x1="72" y1="338" x2="414" y2="338" stroke="#d8d2c4" stroke-width="1.5"/>
+    <text x="72" y="360" font-size="13.5">Onion, garlic and oil at the start;</text>
+    <text x="72" y="380" font-size="13.5">lemon and parsley off the heat.</text>
+
+    <!-- ===== right panel: na crveno ===== -->
+    <rect x="462" y="66" width="390" height="330" rx="6" fill="#fffdf6" stroke="#1a1c1b" stroke-width="2"/>
+    <text x="486" y="96" font-size="12" letter-spacing="1.5" fill="#a9502f">THE RED VERSION</text>
+    <text x="486" y="132" font-family="Georgia, 'Times New Roman', serif" font-size="30" font-weight="bold">na crveno</text>
+
+    <!-- tomato -->
+    <g>
+      <circle cx="546" cy="238" r="42" fill="#a9502f" stroke="#1a1c1b" stroke-width="3"/>
+      <path d="M520 226 C 522 214 530 206 540 202" stroke="#fbf9f4" stroke-width="3" fill="none" stroke-linecap="round"/>
+      <g transform="translate(546 198)">
+        <path d="M0 0 C -6 -12 -20 -18 -32 -14 C -24 -4 -10 2 0 0 Z" fill="#6b7d74"/>
+        <path d="M0 0 C -6 -12 -20 -18 -32 -14 C -24 -4 -10 2 0 0 Z" fill="#6b7d74" transform="rotate(72)"/>
+        <path d="M0 0 C -6 -12 -20 -18 -32 -14 C -24 -4 -10 2 0 0 Z" fill="#6b7d74" transform="rotate(144)"/>
+        <path d="M0 0 C -6 -12 -20 -18 -32 -14 C -24 -4 -10 2 0 0 Z" fill="#6b7d74" transform="rotate(216)"/>
+        <path d="M0 0 C -6 -12 -20 -18 -32 -14 C -24 -4 -10 2 0 0 Z" fill="#6b7d74" transform="rotate(288)"/>
+        <path d="M0 -2 L 0 -14" stroke="#1a1c1b" stroke-width="3" stroke-linecap="round"/>
+      </g>
+    </g>
+    <text x="546" y="314" font-size="11.5" fill="#4a4f4c" text-anchor="middle">tomato</text>
+
+    <g font-size="14">
+      <text x="618" y="216">the same cod, potatoes,</text>
+      <text x="618" y="240">onion and garlic, with</text>
+      <text x="618" y="264">tomato stirred in</text>
+      <text x="618" y="288">before the end</text>
+    </g>
+
+    <!-- ===== what both bowls start with ===== -->
+    <line x1="48" y1="420" x2="852" y2="420" stroke="#d8d2c4" stroke-width="1.5"/>
+    <text x="48" y="444" font-size="12" letter-spacing="1.5" fill="#6b7d74">WHAT BOTH BOWLS START WITH</text>
+    <text x="48" y="468" font-size="14">Dried cod from Norway, soaked 24–36 hours in cold water, the water changed every 6–8 hours.</text>
+    <text x="48" y="488" font-size="14">Potatoes, onion, garlic, olive oil — then lemon and parsley off the heat.</text>
+    <text x="48" y="512" font-size="11.5" fill="#6b7d74">Illustration: Mateo Bianchi / Mare e Terra (own work).</text>
+  </g>
+</svg>
