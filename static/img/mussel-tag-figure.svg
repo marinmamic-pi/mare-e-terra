@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 520" width="900" height="520" role="img" aria-labelledby="t d">
+  <title id="t">A mussel tag with its four lines, and the registration document behind it</title>
+  <desc id="d">An example tag on the left shows a common and scientific species name, a date of packaging, the phrase 'these animals must be alive when sold', and a dashed box for the identification mark. A panel on the right lists the six fields of the registration document that travels with the batch.</desc>
+  <rect width="900" height="520" fill="#fbf9f4"/>
+  <g font-family="Helvetica, Arial, sans-serif" fill="#1e2b26">
+    <!-- the tag -->
+    <rect x="40" y="48" width="380" height="420" rx="6" fill="#fffdf6" stroke="#1e2b26" stroke-width="2"/>
+    <text x="62" y="82" font-size="12" letter-spacing="2" fill="#4b5c55">MARE E TERRA — EXAMPLE TAG</text>
+    <line x1="62" y1="94" x2="398" y2="94" stroke="#c9d2cc" stroke-width="1.5"/>
+
+    <!-- 1 species -->
+    <circle cx="66" cy="138" r="14" fill="#1e2b26"/>
+    <text x="66" y="144" font-size="14" text-anchor="middle" fill="#fffdf6">1</text>
+    <text x="94" y="131" font-size="21" font-weight="bold">Mediterranean mussel</text>
+    <text x="94" y="154" font-size="14.5" font-style="italic" fill="#4b5c55">Mytilus galloprovincialis</text>
+
+    <!-- 2 date of packaging -->
+    <circle cx="66" cy="204" r="14" fill="#1e2b26"/>
+    <text x="66" y="210" font-size="14" text-anchor="middle" fill="#fffdf6">2</text>
+    <text x="94" y="210" font-size="18">Packed 26.12.2026</text>
+
+    <!-- 3 the phrase instead of a date -->
+    <circle cx="66" cy="266" r="14" fill="#1e2b26"/>
+    <text x="66" y="272" font-size="14" text-anchor="middle" fill="#fffdf6">3</text>
+    <g font-family="Georgia, 'Times New Roman', serif" font-size="17" font-style="italic">
+      <text x="94" y="262">these animals must</text>
+      <text x="94" y="284">be alive when sold</text>
+    </g>
+
+    <!-- 4 identification mark, a box only -->
+    <rect x="58" y="318" width="344" height="96" rx="5" fill="none" stroke="#6b7d74" stroke-width="1.5" stroke-dasharray="6 5"/>
+    <circle cx="84" cy="352" r="14" fill="#1e2b26"/>
+    <text x="84" y="358" font-size="14" text-anchor="middle" fill="#fffdf6">4</text>
+    <text x="110" y="357" font-size="17">identification mark</text>
+    <text x="110" y="380" font-size="12.5" fill="#4b5c55">applied at the dispatch centre</text>
+    <text x="74" y="404" font-size="12" fill="#4b5c55">not drawn to shape here</text>
+
+    <!-- right column: what the label carries -->
+    <text x="462" y="72" font-size="12" letter-spacing="2" fill="#4b5c55">WHAT THE LABEL MUST CARRY</text>
+    <g font-size="14">
+      <text x="462" y="102">1  Species: common name and</text>
+      <text x="480" y="120">scientific name — Ch. VII, point 2(a)</text>
+
+      <text x="462" y="148">2  Date of packaging: at least the</text>
+      <text x="480" y="166">day and the month — Ch. VII, point 2(b)</text>
+
+      <text x="462" y="194">3  In place of a best-before date:</text>
+      <text x="480" y="212">the phrase above — Ch. VII, point 2</text>
+
+      <text x="462" y="240">4  Identification mark: applied at</text>
+      <text x="480" y="258">the dispatch centre — Ch. I, point 1</text>
+    </g>
+    <line x1="462" y1="274" x2="852" y2="274" stroke="#c9d2cc" stroke-width="1.5"/>
+
+    <!-- right column: the paper behind -->
+    <text x="462" y="296" font-size="12" letter-spacing="1.4" fill="#4b5c55">THE PAPER BEHIND IT — REGISTRATION DOCUMENT</text>
+    <g font-size="13.5">
+      <text x="462" y="322">(i)    gatherer's identity and address</text>
+      <text x="462" y="342">(ii)   date of harvesting</text>
+      <text x="462" y="362">(iii)  location of the production area</text>
+      <text x="462" y="382">(iv)  health status of the production area</text>
+      <text x="462" y="402">(v)   shellfish species and quantity</text>
+      <text x="462" y="422">(vi)  destination of the batch</text>
+    </g>
+    <text x="462" y="444" font-size="12.5" fill="#4b5c55">Ch. I, point 4(a) — travels with the batch (point 3),</text>
+    <text x="462" y="460" font-size="12.5" fill="#4b5c55">date-stamped on receipt (point 5), kept twelve months (point 6).</text>
+
+    <!-- citation and credit -->
+    <text x="40" y="490" font-size="11.5" fill="#4b5c55">Annex III, Section VII, Regulation (EC) No 853/2004. Example drawn for Mare e Terra; not a real label.</text>
+    <text x="40" y="506" font-size="11.5" fill="#4b5c55">Read in the retained copy on legislation.gov.uk, 22 December 2026. Illustration: Mateo Bianchi / Mare e Terra (own work).</text>
+  </g>
+</svg>
