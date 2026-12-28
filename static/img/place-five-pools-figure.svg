@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 520" width="900" height="520" role="img" aria-labelledby="t d">
+  <title id="t">Five groups of salt pools at Solana Nin: the first four evaporate, the fifth crystallises</title>
+  <desc id="d">A diagram of five pool groups in a row. The first four are labelled evaporation, fed by sun and wind; the fifth is labelled crystallisation. Text notes that the flower of salt crystallises first as a thin layer on the surface and is harvested every day with a micron sieve on a sunny early morning without wind. A strip below gives the saltworks' own figures: 10 days of brine evaporation, crystalline salt of 15–20 mm at the bottom, a harvest season of 63 days on average, and 3,200 t average sea-salt production over the last 10 years.</desc>
+  <g font-family="Helvetica, Arial, sans-serif" fill="#1e2b26">
+  <rect width="900" height="520" fill="#fbf9f4"/>
+  <text x="42" y="44" font-size="11" fill="#4b5c55" letter-spacing="1.4">MARE E TERRA · PLACE · CANDIDATE FIGURE, DAY 19</text>
+  <line x1="42" y1="54" x2="858" y2="54" stroke="#c9d2cc" stroke-width="1.2"/>
+  <text x="42" y="88" font-size="24" font-weight="bold">Five groups of pools, one sieve</text>
+  <text x="42" y="110" font-size="12.5" fill="#4b5c55">The process as the saltworks' own pages describe it — Solana Nin, solananin.hr</text>
+  <text x="42" y="141" font-size="10.5" fill="#4b5c55" letter-spacing="0.4">FIRST FOUR GROUPS: EVAPORATION — sun and wind, dry and warm months</text>
+  <text x="658" y="141" font-size="10.5" fill="#4b5c55" letter-spacing="0.4">FIFTH GROUP: CRYSTALLISATION</text>
+  <rect x="42" y="150" width="138" height="132" rx="3" fill="#fffdf6" stroke="#1e2b26" stroke-width="1.5"/>
+  <text x="56" y="188" font-size="26" font-weight="bold">1</text>
+  <text x="82" y="186" font-size="10.5" fill="#4b5c55">pool group</text>
+  <text x="56" y="220" font-size="11.5" fill="#4b5c55">seawater</text>
+  <text x="56" y="262" font-size="13">evaporation</text>
+  <rect x="196" y="150" width="138" height="132" rx="3" fill="#fffdf6" stroke="#1e2b26" stroke-width="1.5"/>
+  <text x="210" y="188" font-size="26" font-weight="bold">2</text>
+  <text x="236" y="186" font-size="10.5" fill="#4b5c55">pool group</text>
+  <text x="210" y="220" font-size="11.5" fill="#4b5c55">brine</text>
+  <text x="210" y="262" font-size="13">evaporation</text>
+  <rect x="350" y="150" width="138" height="132" rx="3" fill="#fffdf6" stroke="#1e2b26" stroke-width="1.5"/>
+  <text x="364" y="188" font-size="26" font-weight="bold">3</text>
+  <text x="390" y="186" font-size="10.5" fill="#4b5c55">pool group</text>
+  <text x="364" y="220" font-size="11.5" fill="#4b5c55">brine</text>
+  <text x="364" y="262" font-size="13">evaporation</text>
+  <rect x="504" y="150" width="138" height="132" rx="3" fill="#fffdf6" stroke="#1e2b26" stroke-width="1.5"/>
+  <text x="518" y="188" font-size="26" font-weight="bold">4</text>
+  <text x="544" y="186" font-size="10.5" fill="#4b5c55">pool group</text>
+  <text x="518" y="220" font-size="11.5" fill="#4b5c55">brine</text>
+  <text x="518" y="262" font-size="13">evaporation</text>
+  <rect x="658" y="150" width="138" height="132" rx="3" fill="#fffdf6" stroke="#1e2b26" stroke-width="2.4"/>
+  <text x="672" y="188" font-size="26" font-weight="bold">5</text>
+  <text x="698" y="186" font-size="10.5" fill="#4b5c55">pool group</text>
+  <text x="672" y="220" font-size="11.5" fill="#4b5c55">brine</text>
+  <text x="672" y="262" font-size="13">crystallisation</text>
+  <line x1="183" y1="216" x2="186" y2="216" stroke="#4b5c55" stroke-width="1.6"/>
+  <polygon points="192,216 185,211.8 185,220.2" fill="#4b5c55"/>
+  <line x1="337" y1="216" x2="340" y2="216" stroke="#4b5c55" stroke-width="1.6"/>
+  <polygon points="346,216 339,211.8 339,220.2" fill="#4b5c55"/>
+  <line x1="491" y1="216" x2="494" y2="216" stroke="#4b5c55" stroke-width="1.6"/>
+  <polygon points="500,216 493,211.8 493,220.2" fill="#4b5c55"/>
+  <line x1="645" y1="216" x2="648" y2="216" stroke="#4b5c55" stroke-width="1.6"/>
+  <polygon points="654,216 647,211.8 647,220.2" fill="#4b5c55"/>
+  <text x="42" y="303" font-size="12.5">The flower of salt is the first to crystallise: a thin layer on the surface of the brine, harvested every</text>
+  <text x="42" y="320" font-size="12.5">day with a micron sieve in ideal weather — a sunny period without wind, in the early morning hours.</text>
+  <text x="42" y="337" font-size="12.5">The pools are filled with seawater in the spring. Winds named: the 'dry' south-east wind, mistral, light bora.</text>
+  <line x1="727" y1="344" x2="727" y2="290" stroke="#4b5c55" stroke-width="1.2"/>
+  <polygon points="727,288 722.8,296 731.2,296" fill="#4b5c55"/>
+  <line x1="42" y1="356" x2="858" y2="356" stroke="#c9d2cc" stroke-width="1.2"/>
+  <line x1="42" y1="458" x2="858" y2="458" stroke="#c9d2cc" stroke-width="1.2"/>
+  <text x="56" y="394" font-size="25" font-weight="bold">10 days</text>
+  <text x="56" y="416" font-size="11.5">brine evaporation</text>
+  <text x="56" y="432" font-size="11" fill="#4b5c55">before the crystals remain</text>
+  <line x1="246" y1="356" x2="246" y2="458" stroke="#c9d2cc" stroke-width="1.2"/>
+  <text x="260" y="394" font-size="25" font-weight="bold">15–20 mm</text>
+  <text x="260" y="416" font-size="11.5">crystalline salt</text>
+  <text x="260" y="432" font-size="11" fill="#4b5c55">at the bottom of the pan</text>
+  <line x1="450" y1="356" x2="450" y2="458" stroke="#c9d2cc" stroke-width="1.2"/>
+  <text x="464" y="394" font-size="25" font-weight="bold">63 days</text>
+  <text x="464" y="416" font-size="11.5">harvest season</text>
+  <text x="464" y="432" font-size="11" fill="#4b5c55">on average, late spring to autumn</text>
+  <line x1="654" y1="356" x2="654" y2="458" stroke="#c9d2cc" stroke-width="1.2"/>
+  <text x="668" y="394" font-size="25" font-weight="bold">3,200 t</text>
+  <text x="668" y="416" font-size="11.5">sea salt, average</text>
+  <text x="668" y="432" font-size="11" fill="#4b5c55">of the last 10 years</text>
+  <text x="42" y="481" font-size="10.5" fill="#4b5c55">Sources: Solana Nin, solananin.hr/en/about-us/salt/ and /en/home/, fetched 27 December 2026. Values as the saltworks prints</text>
+  <text x="42" y="495" font-size="10.5" fill="#4b5c55">them; not independently measured. The rulebook defines the flower as a thin layer; it gives no numbers.</text>
+  <text x="42" y="511" font-size="10.5" fill="#4b5c55">Figure: Mare e Terra. Candidate drawing, Day 19 — not signed, not in site/.</text>
+  </g>
+</svg>
